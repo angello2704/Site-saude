@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Cadastro Saúde</title>
+
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<h1>Cadastro de Saúde</h1>
+
+<div class="form">
+
+<input id="nome" placeholder="Nome completo">
+
+<input id="cpf" placeholder="CPF">
+
+<label>Data de nascimento:</label>
+<input id="nascimento" type="date">
+
+
+<select id="categoria">
+<option>Gestantes</option>
+<option>Diabéticos</option>
+<option>Hipertensos</option>
+<option>Crianças até 2 anos</option>
+<option>Crianças até 6 anos</option>
+<option>Vacinas HPV</option>
+</select>
+
+
+<textarea id="observacao" placeholder="Observações"></textarea>
+
+
+<label>Foto do documento:</label>
+<input id="foto" type="file" accept="image/*">
+
+
+<button onclick="cadastrar()">
+Cadastrar / Salvar edição
+</button>
+
+</div>
+
+
+<h2>Pacientes cadastrados</h2>
+
+<div id="lista"></div>
+
+
+<script src="script.js"></script>
+
+</body>
+</html>
